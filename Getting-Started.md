@@ -12,9 +12,9 @@
 % npm install
 ```
 
-## **2.** Create a GitHub repository for your new_node_express_app project:
+## **2.** Create a GitHub repository for your **new_node_express_app** project:
 
-Follow the [GitHub Getting started Guide](https://docs.github.com/en/github/getting-started-with-github/create-a-repo) to create a new GitHub repository for your new_node_express_app and add the URL for the remote repository where your local repository will be pushed.
+Follow the [GitHub Getting started Guide](https://docs.github.com/en/github/getting-started-with-github/create-a-repo) to create a new GitHub repository for your **new_node_express_app** and add the URL for the remote repository where your local repository will be pushed.
 
 ```bash
 % git remote add origin https://github.com/<Your-GitHub>/<Your-Project-Repository>.git
@@ -24,7 +24,7 @@ Follow the [GitHub Getting started Guide](https://docs.github.com/en/github/gett
 
 ## **3.** Execute the built-in script to load a sample page of the Starter:
 
-Generic scripts are configured in the **[package.json](./package.json)** file. However, you might customize for your style or your specific demand.
+Generic scripts are configured in the **[package.json](https://github.com/votungphan/nodejs-starters/blob/main/package.json)** file. However, you might customize following your style for your suite.
 
 ```json
 "scripts": {
@@ -42,8 +42,8 @@ Generic scripts are configured in the **[package.json](./package.json)** file. H
 ```
 
 ```bash
-# Execute following command to load the starter
+# Execute following command to load the starter sample Home page
 % npm run watch:ts
 ```
 
-The following Home page is built with the **[Eta template engine](https://eta.js.org/)** from the **[Bootstrap v5.0](https://getbootstrap.com/docs/5.0/getting-started/download/)** starter template: ![Home Page](./docs/images/Home.png)
+The following Home page is built with the **[Eta template engine](https://eta.js.org/)** on the **[Bootstrap v5.0](https://getbootstrap.com/docs/5.0/getting-started/download/)** starter template: ![Home Page](https://github.com/votungphan/nodejs-starters/blob/main/docs/images/Home.png)
