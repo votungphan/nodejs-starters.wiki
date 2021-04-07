@@ -1,5 +1,3 @@
-# **Getting Started**
-
 ## **1.** Clone the repository and install npm dependencies and utilities:
 
 ```bash
