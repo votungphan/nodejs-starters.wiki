@@ -33,7 +33,7 @@ src/
 Following illustrates the use cases for each directory as recommended above:
 - **dist/**: This directory is to contain the compiled code of the application.
 - **test/**: This directory contains tests of the application.
-> - jest/: This directory contains application tests.
+> - jest/: This directory contains the Jest tests of the application.
 - **src/**: This directory contains sources of your application. It follows the **MVC Design Pattern** and contains additional directories such as config/, ulti/ and lib/ for specific needs for the project.
 > - models/, views/, controllers/: These directories are for the default controller, model or view directories.
 > - config/: The application configuration directory.
