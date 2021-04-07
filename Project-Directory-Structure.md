@@ -1,5 +1,3 @@
-# **Recommended Project Directory Structure**
-
 There are many great recommendations out there and you can select one of them for your project. The Starter kit recommends to follow the **[MVC Design Pattern](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)** for the web application development project.
 
 ```bash
