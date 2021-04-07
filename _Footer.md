@@ -1,1 +1,1 @@
-_**Copyright ©2021 Phan Vo**_ \<votungphan@gmail.com\>.
+_**MIT License & Copyright ©2021 Phan Vo**_
