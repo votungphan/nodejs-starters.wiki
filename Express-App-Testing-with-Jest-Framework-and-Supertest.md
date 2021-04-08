@@ -1,5 +1,7 @@
 ## Jest Testing Framework Integration
 
+As specified in the [**Jest**](https://jestjs.io/) website, Jest is a delightful JavaScript Testing Framework with a focus on simplicity. You can easily find helpful resources from the Jest community. Following is a very basic sample of the Jest configuration file for testing your Express application, [**jest.config.js**](https://github.com/votungphan/nodejs-starters/blob/main/jest.config.js):
+
 ```bash
 # Install Jest and SupperTest
 npm install jest ts-jest @types/jest --save-dev
@@ -11,11 +13,12 @@ npx jest --init
 
 ## SupperTest Integration
 
+Following is a sample Jest test coding file which use [**SupperTest**](https://github.com/visionmedia/supertest) module for testing HTTP over your application, [**test/jest/home.test.ts**](https://github.com/votungphan/nodejs-starters/blob/main/test/jest/home.test.ts):
+
 ```bash
 # Install SupperTest
 npm install supertest @types/supertest --save-dev
 ```
-Following is a sample Jest test coding file which use [**SupperTest**](https://github.com/visionmedia/supertest) module for testing HTTP on your application, [**test/jest/home.test.ts**](https://github.com/votungphan/nodejs-starters/blob/main/test/jest/home.test.ts).
 
 ## Testing Your Express Application
 
