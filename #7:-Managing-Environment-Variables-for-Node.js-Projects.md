@@ -19,3 +19,37 @@ Working with environment variables which are external to our application is a gr
 ```bash
 % npm install dotenv --save
 ```
+
+There are many different approaches to use the **dotenv** to manage environment variables for the Node.js project. Following is my recommended approach to safely manage environment variables for our Node.js project. You can prefer into the full source code, [**src/util/secrets.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/util/secrets.ts):
+
+- SAFE_ENV=true or SAFE_ENV=false from the command line to specify loading the environment variables from either **.env.example** or **.env** file. 
+- All environment variables would be validated before loading into the process.env variables for using in our application codebase.
+
+```typescript
+// src/util/secrets.ts
+import dotenv from 'dotenv';
+import logger from './logger';
+
+const { SAFE_ENV } = process.env;
+
+if (!SAFE_ENV && prodENV) {
+   logger.info('Using .env for the %s mode with SAFE_ENV as %s', ENVIRONMENT, SAFE_ENV);
+   dotenv.config({ path: pathProdENV });
+} else if (SAFE_ENV && safeENV) {
+   logger.info('Using .env.example for the %s mode with SAFE_ENV=%s', ENVIRONMENT, SAFE_ENV);
+   dotenv.config({ path: pathSafeENV });
+} else {
+   logger.info('Neither .env nor .env.example file is specified');
+}
+
+export const { MONGODB_URI } = process.env;
+export const { MONGODB_NAME } = process.env;
+export const { MONGODB_SESSION } = process.env;
+export const { SESSION_SECRET } = process.env;
+
+/*
+ * TODO: need to validate required environment variables
+ * Example: SESSION_SECRET is required if MONGODB_URI specified
+ */
+
+```
