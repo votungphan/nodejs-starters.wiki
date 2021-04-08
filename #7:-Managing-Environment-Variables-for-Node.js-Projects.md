@@ -17,5 +17,5 @@ After the installation, you can specify the environment variables as below examp
 [**dotenv**](https://github.com/motdotla/dotenv)
 
 ```bash
-% npm install dotenv --save-dev
+% npm install dotenv --save
 ```
