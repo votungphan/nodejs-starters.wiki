@@ -1,3 +1,3 @@
-## Same environment variables across platforms with **cross-env** Module 
+## Uses same environment variables across platforms with **cross-env**
 
-## **dotenv** Module Integration
+## Loads environment variables to the Node.js **process.env** with **dotenv**
