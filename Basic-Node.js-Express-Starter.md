@@ -69,5 +69,8 @@ export default server;
 ```
 - Execute below command to run the application, and afterward, open your http://localhost:3000/ to check your result
 ```bash
+# Run the TypeScript app 
 npx ts-node src/server.ts
+# Run the JavaScript built version app: 
+npx tsc && npx node dist/server.js
 ```
