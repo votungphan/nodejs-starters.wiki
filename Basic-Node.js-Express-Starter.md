@@ -1,6 +1,3 @@
-In this article:
-[[_TOC_]]
-
 ## Node.js initialization, Express and TypeScript installation
 
 ```bash
