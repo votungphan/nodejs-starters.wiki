@@ -19,5 +19,8 @@ npm install supertest @types/supertest --save-dev
 ## Testing Your Express Application
 
 ```bash
-npm run test:jest
+# Run Jest test
+npx jest --forceExit --coverage --verbose
+# Run Jest test with watch mode
+npx jest --forceExit --coverage --verbose --watch
 ```
