@@ -1,5 +1,3 @@
-Following is the summary of basic steps to create the **Node.js Express Starter**. 
-
 ## Node.js initialization, Express and TypeScript installation for the project
 
 ```bash
