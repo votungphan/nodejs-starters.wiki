@@ -8,7 +8,7 @@ The most mature module for the Node.js application logger is [**winston**](https
 ```
 ## Node.js Logger Customization
 
-There are many good way to custom your Node.js logger. Following is a basic sample to illustrate how easy to customize the Node.js logger for supporting multi-levels logging into both the standard stdout and the file system. You can find the full source code of the logger, [**src/util/logger.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/util/logger.ts), then afterward, you can import to use the logger in your application to avoid the eslint no-console failures from your source code.
+There are many good way to custom your Node.js logger. Following is a basic sample to illustrate how easy to customize the Node.js logger for supporting multi-levels logging into not only to console but also to a file. You can find the full source code of the logger, [**src/util/logger.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/util/logger.ts), then afterward, you can import to use the logger in your application to avoid the eslint no-console failures from your source code.
 
 ```typescript
 // file: src/util/logger.ts
