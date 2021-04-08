@@ -24,3 +24,10 @@ npx jest --forceExit --coverage --verbose
 # Run Jest test with watch mode
 npx jest --forceExit --coverage --verbose --watch
 ```
+
+- A sample Jest test report with failed checks:
+![Jest Test Failed Report](https://github.com/votungphan/nodejs-starters/blob/main/docs/images/JestTestFailedReport.png)
+- A sample Jest test report with passed checks:
+![Jest Test Failed Report](https://github.com/votungphan/nodejs-starters/blob/main/docs/images/JestTestPassedReport.png)
+- A sample Jest test coverage report through the Jest-Stare reporter:
+![Jest Test Failed Report](https://github.com/votungphan/nodejs-starters/blob/main/docs/images/JestStareCoverage.png)
