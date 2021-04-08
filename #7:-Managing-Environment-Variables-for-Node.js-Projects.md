@@ -22,7 +22,7 @@ Working with environment variables which are external to our application is a gr
 
 There are many different approaches to use the **dotenv** to manage environment variables for the Node.js project. Following is my recommended approach to safely manage environment variables for our Node.js project. You can prefer into the full source code, [**src/util/secrets.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/util/secrets.ts):
 
-- SAFE_ENV=true to specify loading the environment variables from **.env.example** file.
+- SAFE_ENV=true to specify loading the environment variables from **.env.example** file, mostly with the development mode.
 - SAFE_ENV=false to specify loading the environment variables from **.env** file for testing with the real environment variables. 
 
 ```typescript
