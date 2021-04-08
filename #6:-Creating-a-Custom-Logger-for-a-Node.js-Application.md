@@ -1,4 +1,4 @@
-## **Pino** Integration
+## **Pino** Node.js Logger Integration
 
 The most mature module for the Node.js application logger is [**](https://github.com/winstonjs/winston). However, I'm personally a big fan of [**pino**](https://github.com/pinojs/pino) as it's Very low overhead Node.js logger. My recommendation is to use [**pino-multi-stream**](https://github.com/pinojs/pino-multi-stream) to custom the Logger for Node.js application.
 
