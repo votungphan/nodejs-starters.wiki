@@ -15,6 +15,7 @@ npx jest --init
 # Install SupperTest
 npm install supertest @types/supertest --save-dev
 ```
+Following is a sample Jest test coding file which use [**SupperTest**](https://github.com/visionmedia/supertest) module for testing HTTP on your application, [**test/jest/home.test.ts**](https://github.com/votungphan/nodejs-starters/blob/main/test/jest/home.test.ts).
 
 ## Testing Your Express Application
 
