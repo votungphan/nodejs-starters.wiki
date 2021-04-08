@@ -1,4 +1,4 @@
-## Node.js initialization, Express and TypeScript installation for the project
+## Node.js initialization, Express and TypeScript installation
 
 ```bash
 # Install Node.js
