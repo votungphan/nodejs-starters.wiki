@@ -19,5 +19,5 @@ src/views/
 [**Eta Template Engine**](https://github.com/eta-dev/eta)
 
 ```bash
-npm install eta --save
+% npm install eta --save
 ```
