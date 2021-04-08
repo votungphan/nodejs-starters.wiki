@@ -30,7 +30,7 @@ npm install babel-preset-airbnb @babel/eslint-parser @babel/eslint-plugin --save
 npx eslint --init
 ```
 
-This is my personal style using **ESLint** for the code linter with **AirBnB** coding style, **Prettier** for the code and **Babel** for the compiler to enable using modern JavaScript. 
+This is my personal style using **ESLint** for the code linter with **AirBnB** coding style, **Prettier** for the code formatter and **Babel** for the JavaScript compiler to enable using modern JavaScript. 
 
 - Sample ESLint configuration files: [.eslintrc.js](https://github.com/votungphan/nodejs-starters/blob/main/.eslintrc.js) and [.eslintignore](https://github.com/votungphan/nodejs-starters/blob/main/.eslintignore)
 - Sample Prettier configuration file: [.prettierrc.js](https://github.com/votungphan/nodejs-starters/blob/main/.prettierrc.js)
