@@ -6,6 +6,8 @@ The [**cross-env**](https://github.com/kentcdodds/cross-env) module works like a
 % npm install cross-env --save-dev 
 ```
 
+After the installation, you can specify the environment variables as below example to specify SAFE_ENV=true environment variable from either Windows CMD or MacOS terminal
+
 ```bash
 npx cross-env SAFE_ENV=true nodemon --config src/config/nodemon.json --inspect src/server.ts
 ```
