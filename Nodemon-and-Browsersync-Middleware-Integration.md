@@ -15,7 +15,7 @@ npx nodemon --config src/config/nodemon.json --inspect dist/server.js
 
 [**BrowserSync**](https://github.com/BrowserSync/browser-sync) is a great tool to keep multiple browsers & devices in sync when building websites. I personally think the **BrowserSync** works like a charm although its document is not clear for getting started.
 
-Basically, in order to use BrowserSync together with Nodemon for your application, you need to use the proxy mode wrap your vhost with a proxy URL to view your sites. You can prefer my setup in the application server as below, **src/server.ts**, then afterwards, your default Browser would open automatically with your application whenever **Nodemon** is triggered becauses of files' change as in the **Nodemon** configuration, [**src/config/nodemon.json**](https://github.com/votungphan/nodejs-starters/blob/main/src/config/nodemon.json):
+Basically, in order to use BrowserSync together with Nodemon for your application, you need to use the proxy mode wrap your vhost with a proxy URL to view your sites. You can prefer my setup in the application server as below, [**src/server.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/server.ts), then afterwards, your default Browser would open automatically with your application whenever **Nodemon** is triggered becauses of files' change as in the **Nodemon** configuration, [**src/config/nodemon.json**](https://github.com/votungphan/nodejs-starters/blob/main/src/config/nodemon.json):
 
 ```typescript
 // Update src/server.ts to use Browsersync
