@@ -35,3 +35,39 @@ This is my personal style using **ESLint** for the code linter with **AirBnB** c
 - Sample ESLint configuration files: [.eslintrc.js](https://github.com/votungphan/nodejs-starters/blob/main/.eslintrc.js) and [.eslintignore](https://github.com/votungphan/nodejs-starters/blob/main/.eslintignore)
 - Sample Prettier configuration file: [.prettierrc.js](https://github.com/votungphan/nodejs-starters/blob/main/.prettierrc.js)
 - Sample Babel configuration file: [.babelrc.js](https://github.com/votungphan/nodejs-starters/blob/main/.babelrc.js)
+
+## The "Hello, World!' Express application
+
+- Create the Node.js Express entry-point file, **src/app.ts**:
+```typescript
+// src/app.ts
+import express from 'express';
+
+const app = express();
+app.get('/', (req, res) => {
+   res.send('Express App: Hello, World!');
+});
+
+export default app;
+```
+
+- We’re ready to configure Express middleware modules and the simple route of our API, **src/server.ts**:
+```typescript
+// src/server.ts
+import app from './app';
+
+app.set('port', 3000);
+const server = app.listen(app.get('port'), () => {
+   console.log(
+      'App is running at http://localhost:%d in %s mode',
+      app.get('port'),
+      app.get('env'),
+   );
+});
+
+export default server;
+```
+- Execute below command to run the application, and afterward, open your http://localhost:3000/ to check your result
+```bash
+npx ts-node src/server.ts
+```
