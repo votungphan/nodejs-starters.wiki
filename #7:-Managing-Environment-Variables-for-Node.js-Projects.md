@@ -22,8 +22,8 @@ Working with environment variables which are external to our application is a gr
 
 There are many different approaches to use the **dotenv** to manage environment variables for the Node.js project. Following is my recommended approach to safely manage environment variables for our Node.js project. You can prefer into the full source code, [**src/util/secrets.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/util/secrets.ts):
 
-- SAFE_ENV=true or SAFE_ENV=false from the command line to specify loading the environment variables from either **.env.example** or **.env** file. 
-- All environment variables would be validated before loading into the process.env variables for using in our application codebase.
+- SAFE_ENV=true to specify loading the environment variables from **.env.example** file.
+- SAFE_ENV=false to specify loading the environment variables from **.env** file for testing with the real environment variables. 
 
 ```typescript
 // src/util/secrets.ts
@@ -46,10 +46,9 @@ export const { MONGODB_URI } = process.env;
 export const { MONGODB_NAME } = process.env;
 export const { MONGODB_SESSION } = process.env;
 export const { SESSION_SECRET } = process.env;
-
-/*
- * TODO: need to validate required environment variables
- * Example: SESSION_SECRET is required if MONGODB_URI specified
- */
-
 ```
+
+## Validate important environment variables before using in the application codebase
+
+- TODO: need to validate required environment variables
+- Example: SESSION_SECRET is required if MONGODB_URI specified
