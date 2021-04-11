@@ -34,7 +34,7 @@ src/views/
 - Bootstrap and JQuery Installation:
 
 ```bash
-npm i bootstrap @types/bootstrap jquery @types/jquery --save
+% npm i bootstrap @types/bootstrap jquery @types/jquery --save
 ```
 
 - TODO: step by step guide to add npm **Bootstrap** to your Express application
