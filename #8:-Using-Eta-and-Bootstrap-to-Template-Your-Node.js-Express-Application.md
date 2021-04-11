@@ -13,7 +13,7 @@ The **Eta** template engine support either JavaScript or TypeScript so it is jus
 % npm install eta --save
 ```
 
-## Style the App with **Bootstrap**
+## Style the App with the CDN **Bootstrap**
 
 ```bash
 % tree src/views/
@@ -28,3 +28,13 @@ src/views/
     ├── header.eta
     └── layout.eta
 ```
+
+## Support the offline mode with the npm **Bootstrap**
+
+- Bootstrap and JQuery Installation:
+
+```bash
+npm i bootstrap @types/bootstrap jquery @types/jquery --save
+```
+
+- TODO: step by step guide to add npm **Bootstrap** to your Express application
