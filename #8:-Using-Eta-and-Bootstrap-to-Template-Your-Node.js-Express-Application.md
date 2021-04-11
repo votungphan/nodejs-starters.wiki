@@ -76,7 +76,11 @@ src/views/
 </footer>
 ```
 
-- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta). It includes "**<%~ await includeFile('./head') %>**" to specify the **head.eta** template, "**<%~ await includeFile('./header') %>**" to specify the **header.eta** template, "**<%~ await it.body %>**" to specify the body contents and "**<%~ await includeFile('./footer', {author: it.name}) %>**" to specify the **footer.eta** template with a new **author** variable:
+- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta): 
+> - "**<%~ await includeFile('./head') %>**" to specify the **head.eta** template
+> - "**<%~ await includeFile('./header') %>**" to specify the **header.eta** template
+> - "**<%~ await it.body %>**" to specify the body contents
+> - "**<%~ await includeFile('./footer', {author: it.name}) %>**" to specify the **footer.eta** template with a new **author** variable:
 
 ```html
 <!DOCTYPE html>
