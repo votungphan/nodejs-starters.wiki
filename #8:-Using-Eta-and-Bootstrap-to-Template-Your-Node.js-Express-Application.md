@@ -144,10 +144,10 @@ export default home;
 ```typescript
 import express from 'express';
 import * as eta from 'eta';
-
 import * as homeController from './controllers/home';
 
 eta.configure({ cache: false, async: true });
+const app = express();
 app.set('views', 'src/views');
 app.engine('.eta', eta.renderFileAsync); // Eta async mode
 app.set('view engine', 'eta');
