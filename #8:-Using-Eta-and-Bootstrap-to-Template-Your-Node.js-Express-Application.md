@@ -76,7 +76,7 @@ src/views/
 </footer>
 ```
 
-- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta). Be noted that this example uses **async** and **await** in the templates with the **async** mode of the Eta:
+- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta). Be noted that this example uses **async** and **await** in the templates with the **async** mode specified in the Eta configuration in your application:
 
 > - "**<%~ await includeFile('./head') %>**" to specify the **head.eta** template
 > - "**<%~ await includeFile('./header') %>**" to specify the **header.eta** template
