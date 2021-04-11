@@ -157,6 +157,14 @@ app.get('/', homeController.default);
 export default app;
 ```
 
+- Execute the following command to review how your **Homepage** view looks like:
+
+```bash
+% npm run watch:ts
+```
+
+![Home page](https://github.com/votungphan/nodejs-starters/blob/main/docs/images/Home.png)
+
 ## Support the offline mode with the npm Bootstrap
 
 - **Bootstrap** and **JQuery** Installation:
