@@ -5,7 +5,7 @@ If you like to have a tool to help you to enhance the UI of your Node.js app, th
 
 ## The template engine, [Eta](https://github.com/eta-dev/eta)
 
-There are many great template engines for the Node.js Express application such as [**Ejs**](https://ejs.co/), [**Pug**](https://pugjs.org/api/getting-started.html) and [**Mustache**](https://www.npmjs.com/package/mustache). Even though the **Eta** template engine is very young, I'm personally a big fan of [**Eta**](https://eta.js.org/) as its advantages over other mature template engines.
+There are many popular template engines for the Node.js Express application such as [**Ejs**](https://ejs.co/), [**Pug**](https://pugjs.org/api/getting-started.html) and [**Mustache**](https://www.npmjs.com/package/mustache). Even though the **Eta** template engine is very young, I'm personally a big fan of [**Eta**](https://eta.js.org/) as its advantages over other mature template engines.
 
 The **Eta** template engine supports either JavaScript or TypeScript so it is just simply to install **Eta** template engine into your Node.js Express application as following command, and then you are able to use **Eta** in your application.
 
