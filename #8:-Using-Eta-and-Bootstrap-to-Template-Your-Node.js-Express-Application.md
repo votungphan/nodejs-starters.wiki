@@ -68,6 +68,14 @@ src/views/
 </header>
 ```
 
+- Create [**src/views/partials/footer.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/footer.eta)
+
+```html
+<footer class="pt-5 my-5 text-muted border-top">
+   Created by the Bootstrap team and updated by <%= it.author %> &middot; &copy; 2021
+</footer>
+```
+
 ## Support the offline mode with the npm Bootstrap
 
 - **Bootstrap** and **JQuery** Installation:
