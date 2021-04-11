@@ -80,7 +80,7 @@ src/views/
 > - "**<%~ await includeFile('./head') %>**" to specify the **head.eta** template
 > - "**<%~ await includeFile('./header') %>**" to specify the **header.eta** template
 > - "**<%~ await it.body %>**" to specify the body contents
-> - "**<%~ await includeFile('./footer', {author: it.name}) %>**" to specify the **footer.eta** template with a new **author** variable:
+> - "**<%~ await includeFile('./footer', {author: it.name}) %>**" to specify the **footer.eta** template with a new **author** variable defined
 
 ```html
 <!DOCTYPE html>
