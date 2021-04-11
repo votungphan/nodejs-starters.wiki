@@ -76,6 +76,27 @@ src/views/
 </footer>
 ```
 
+- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta):
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+   <%~ await includeFile('./head') %>
+   <body>
+      <div class="col-lg-8 mx-auto p-3 py-md-5">
+         <%~ await includeFile('./header') %>
+         <%~ await it.body %>
+         <%~ await includeFile('./footer', {author: it.name}) %>
+      </div>
+      <script
+         src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+         integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+         crossorigin="anonymous"
+      ></script>
+   </body>
+</html>
+```
+
 ## Support the offline mode with the npm Bootstrap
 
 - **Bootstrap** and **JQuery** Installation:
