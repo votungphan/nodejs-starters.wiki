@@ -15,7 +15,7 @@ The **Eta** template engine supports either JavaScript or TypeScript so it is ju
 
 ## Style the App with the CDN Bootstrap and the Eta template engine
 
-- Follow the **MVC** design pattern as discussed in the [**Project Directory Structure**](https://github.com/votungphan/nodejs-starters/wiki/%232.-Project-Directory-Structure) to organize **Eta** template files of your application views. For example, it is the **Home** page in this example:
+- Follow the **MVC** design pattern as discussed in the [**Project Directory Structure**](https://github.com/votungphan/nodejs-starters/wiki/%232.-Project-Directory-Structure) to organize **Eta** template files of your application views. For example, it is the **Home** page view in this example:
 
 ```bash
 % tree src/views/
@@ -29,6 +29,30 @@ src/views/
     ├── head.eta
     ├── header.eta
     └── layout.eta
+```
+
+- Create the [**src/partials/head.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/head.eta):
+```html
+<head>
+   <meta charset="utf-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <meta name="Phan Vo" content="Bootstrap Home Page" />
+   <meta name="generator" content="Hugo 0.82.0" />
+   <title>Starter Template · Bootstrap v5.0</title>
+   <link
+      rel="canonical"
+      href="https://getbootstrap.com/docs/5.0/examples/starter-template/"
+   />
+   <!-- Bootstrap core CSS -->
+   <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+      crossorigin="anonymous"
+   />
+   <!-- Custom styles for this template -->
+   <link href="home.css" rel="stylesheet" />
+</head>
 ```
 
 ## Support the offline mode with the npm Bootstrap
