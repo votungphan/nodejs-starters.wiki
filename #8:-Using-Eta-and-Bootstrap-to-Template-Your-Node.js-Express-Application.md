@@ -15,7 +15,7 @@ The **Eta** template engine supports either JavaScript or TypeScript so it is ju
 
 ## Style the App with the CDN Bootstrap and the Eta template engine
 
-- Follow the *MVC** design pattern to organize the **Eta** template files of your application views:
+- Follow the **MVC** design pattern as discussed in the [**Project Directory Structure**](https://github.com/votungphan/nodejs-starters/wiki/%232.-Project-Directory-Structure) to organize the **Eta** template files of your application views:
 
 ```bash
 % tree src/views/
