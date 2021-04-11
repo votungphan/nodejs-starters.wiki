@@ -97,10 +97,9 @@ src/views/
 </html>
 ```
 
-- Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta):
+- Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta). It includes "**<% layout('../partials/layout') %>**" to specify the layout template to be used for rendering the Home page view:
 
 ```html
-<!-- Define the layout template -->
 <% layout('../partials/layout') %>
 <!-- Content of the Home page -->
 <h1>Get started with Bootstrap</h1>
