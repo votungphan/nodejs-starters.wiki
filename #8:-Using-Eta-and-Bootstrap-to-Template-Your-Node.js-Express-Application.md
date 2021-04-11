@@ -111,6 +111,10 @@ src/views/
 <!-- Content of the Home page -->
 <h1>Get started with Bootstrap</h1>
 <h1>Get started with Eta</h1>
+<h2>Why Eta in summary:</h2>
+   <% it.reasons.forEach(function(reasonItem){%>
+      <li><%= reasonItem %></li>
+   <% }) %>
 ```
 
 ## Support the offline mode with the npm Bootstrap
