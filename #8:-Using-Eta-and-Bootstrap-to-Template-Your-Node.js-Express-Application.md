@@ -97,6 +97,16 @@ src/views/
 </html>
 ```
 
+- Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta):
+
+```html
+<!-- Define the layout template -->
+<% layout('../partials/layout') %>
+<!-- Content of the Home page -->
+<h1>Get started with Bootstrap</h1>
+<h1>Get started with Eta</h1>
+```
+
 ## Support the offline mode with the npm Bootstrap
 
 - **Bootstrap** and **JQuery** Installation:
