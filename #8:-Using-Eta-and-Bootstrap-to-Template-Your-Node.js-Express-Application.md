@@ -118,6 +118,45 @@ src/views/
    <% }) %>
 ```
 
+- Create the **Controller** for the **Home** page, [**src/controllers/home.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/controllers/home.ts):
+
+```typescript
+import { Request, Response } from 'express';
+
+const home = (req: Request, res: Response): unknown => {
+   // return res.status(200).send('From Express App: Hello, World!');
+   return res
+      .status(200)
+      .set('cache-control', 'no-store')
+      .render('home/home', {
+         title: 'Home',
+         name: 'Phan Vo',
+         favorite: 'Eta',
+         reasons: ['Fast', 'Lightweight', 'Simple', 'EJS compatible', 'Fun'],
+      });
+};
+
+export default home;
+```
+
+- Add **Eta** template with CDN **Bootstrap** into the Express application, [**src/app.ts**](https://github.com/votungphan/nodejs-starters/blob/main/src/app.ts):
+
+```typescript
+import express from 'express';
+import * as eta from 'eta';
+
+import * as homeController from './controllers/home';
+
+eta.configure({ cache: false, async: true });
+app.set('views', 'src/views');
+app.engine('.eta', eta.renderFileAsync); // Eta async mode
+app.set('view engine', 'eta');
+app.set('view cache', false);
+app.get('/', homeController.default);
+
+export default app;
+```
+
 ## Support the offline mode with the npm Bootstrap
 
 - **Bootstrap** and **JQuery** Installation:
