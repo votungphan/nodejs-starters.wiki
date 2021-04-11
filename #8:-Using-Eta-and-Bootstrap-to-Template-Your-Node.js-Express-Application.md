@@ -105,6 +105,7 @@ src/views/
 - Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta):
 
 > - "**<% layout('../partials/layout') %>**" to specify the layout template to be used for rendering the Home page view
+> - "**<% it.reasons.forEach(function(reasonItem){%>**" to illustrate how to use **Loops** in the **Eta** template
 
 ```html
 <% layout('../partials/layout') %>
