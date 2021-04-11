@@ -13,7 +13,7 @@ The **Eta** template engine supports either JavaScript or TypeScript so it is ju
 % npm install eta --save
 ```
 
-## Style the App with the CDN Bootstrap
+## Style the App with the CDN Bootstrap and the Eta template engine
 
 ```bash
 % tree src/views/
