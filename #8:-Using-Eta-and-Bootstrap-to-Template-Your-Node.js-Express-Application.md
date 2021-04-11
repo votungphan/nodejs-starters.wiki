@@ -1,9 +1,9 @@
 
-## The latest Bootstrap, [**Bootstrap v5.0**](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
+## The latest Bootstrap, [Bootstrap v5.0](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
 
 If you like to have a tool to help you to enhance the UI of your Node.js app, the **Bootstrap** front-end framework is for you. This article is to illustrate a very basic way to integrate Bootstrap into your Node.js Express application. It is very easy to start with a [**download**](https://getbootstrap.com/docs/5.0/getting-started/download/) of the Bootstrap v5.0 starter template. 
 
-## [**Eta Template Engine**](https://github.com/eta-dev/eta)
+## [Eta Template Engine](https://github.com/eta-dev/eta)
 
 There are many great template engines for the Node.js Express application such as [**EJS**](https://ejs.co/) and [**Pug**](https://pugjs.org/api/getting-started.html). Even though the **Eta** template engine is very young, I'm personally a big fan of [**Eta**](https://eta.js.org/) as its advantages over other mature template engines.
 
@@ -13,7 +13,7 @@ The **Eta** template engine supports either JavaScript or TypeScript so it is ju
 % npm install eta --save
 ```
 
-## Style the App with the CDN **Bootstrap**
+## Style the App with the CDN Bootstrap
 
 ```bash
 % tree src/views/
@@ -29,9 +29,9 @@ src/views/
     └── layout.eta
 ```
 
-## Support the offline mode with the npm **Bootstrap**
+## Support the offline mode with the npm Bootstrap
 
-- Bootstrap and JQuery Installation:
+- **Bootstrap** and **JQuery** Installation:
 
 ```bash
 % npm i bootstrap @types/bootstrap jquery @types/jquery --save
