@@ -76,7 +76,8 @@ src/views/
 </footer>
 ```
 
-- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta): 
+- Create the most important part of the template [**src/views/partials/layout.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/partials/layout.eta). Be noted that this example uses **async** and **await** in the templates with the **async** mode of the Eta:
+
 > - "**<%~ await includeFile('./head') %>**" to specify the **head.eta** template
 > - "**<%~ await includeFile('./header') %>**" to specify the **header.eta** template
 > - "**<%~ await it.body %>**" to specify the body contents
@@ -101,7 +102,9 @@ src/views/
 </html>
 ```
 
-- Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta). It includes "**<% layout('../partials/layout') %>**" to specify the layout template to be used for rendering the Home page view:
+- Create the template of the **Home** page view [**src/views/home/home.eta**](https://github.com/votungphan/nodejs-starters/blob/main/src/views/home/home.eta):
+
+> - "**<% layout('../partials/layout') %>**" to specify the layout template to be used for rendering the Home page view
 
 ```html
 <% layout('../partials/layout') %>
